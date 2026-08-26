@@ -1,0 +1,197 @@
+@font-face {
+    font-family: 'vazir';
+    src: url(../fonts/vazir.eot),
+    url(../fonts/vazir.ttf),
+    url(../fonts/vazir.woff),
+    url(../fonts/vazir.woff);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    
+}
+body{
+    font-family: 'arial';
+    direction: ltr;
+    height: 100vh;
+  
+}
+.home{
+    width: 100%;
+    height: 100vh;
+    background: url(../images/special-product-bg.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    top: 0;
+    right: 0;
+}
+.container{
+    width: 90%;
+    margin:0 auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+header{
+    width: 100%;
+    background-color: pink;
+    height: 8vh;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+header ul{
+    display: flex;
+    height: 8vh;
+    align-items: center;
+    justify-content: space-between;
+
+}
+header ul li{
+    margin: 0 30px;
+    
+}
+header ul li a{
+    display: block;
+    color: #fff;
+    font-size: 16px;
+    transition: all .3s ease-in;
+    -webkit-transition: all .3s ease-in;
+    -moz-transition: all .3s ease-in;
+    -ms-transition: all .3s ease-in;
+    -o-transition: all .3s ease-in;
+}
+header ul li a:hover{
+    color:#fc98a9;
+}
+header .logo{
+    height: 100%;
+}
+
+/* resposnive */
+
+.navbar-toggle{
+    width: 44px;
+    height: 34px;
+    background: #fff;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -o-border-radius: 4px;
+    display: none;
+}
+.navbar-toggle span{
+    width: 20px;
+    height: 2px;
+    background-color: #fc98a9;
+    display: block;
+    margin: auto;
+    position: relative;
+
+}
+.navbar-toggle span::before,
+.navbar-toggle span::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    right: 0;
+    background-color: #fc98a9;
+
+}
+.navbar-toggle span::before{
+    transform: translateY(-6px);
+    -webkit-transform: translateY(-6px);
+    -moz-transform: translateY(-6px);
+    -ms-transform: translateY(-6px);
+    -o-transform: translateY(-6px);
+}
+.navbar-toggle span::after{
+    transform: translateY(6px);
+    -webkit-transform: translateY(6px);
+    -moz-transform: translateY(6px);
+    -ms-transform: translateY(6px);
+    -o-transform: translateY(6px);
+}
+
+/* responsive */
+@media screen and (max-width:992px){
+    .container{
+        width: 90%;
+    }
+    .row{
+        display: flex;
+        flex-direction: row-reverse;
+    }
+    header{
+        height: auto;
+        padding: 10px 0;
+    }
+    .navbar-toggle{
+        display: block;
+    }
+    .navbar-toggle.active span{
+        background-color: transparent;
+    }
+    .navbar-toggle.active span::before{
+        transform: rotate(45deg);
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+    }
+    .navbar-toggle.active span::after{
+        transform: rotate(135deg);
+        -webkit-transform: rotate(135deg);
+        -moz-transform: rotate(135deg);
+        -ms-transform: rotate(135deg);
+        -o-transform: rotate(135deg);
+}
+
+
+    header .nav{
+       width: 100%;
+       background-color: pink;
+       height: 0;
+       visibility: hidden;
+       overflow: hidden;
+       transition: all .3s ease-in-out;
+       -webkit-transition: all .3s ease-in-out;
+       -moz-transition: all .3s ease-in-out;
+       -ms-transition: all .3s ease-in-out;
+       -o-transition: all .3s ease-in-out;
+}
+    header .nav.open{
+        visibility: visible;
+    }
+    header .nav ul{
+        display: block;
+        padding: 10px 0;
+        border-top: 1px solid rgba(255,255,255,.2);
+        margin-top: 12px;
+        height: auto;
+
+    }
+    header  ul li a{
+       padding: 10px 0;
+    }
+    
+
+
+
+}
